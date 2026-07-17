@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University News Portal</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            margin:0;
+        }
+
+        header{
+            background:maroon;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            text-decoration:underline;
+        }
+
+        h2{
+            text-align:center;
+            color:#333;
+        }
+
+        .news{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin:20px;
+        }
+
+        .card{
+            width:280px;
+            background:white;
+            border-radius:10px;
+            box-shadow:0 0 8px gray;
+            padding:15px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.03);
+        }
+
+        .card h3{
+            color:maroon;
+            margin-top:0;
+        }
+
+        table{
+            width:90%;
+            margin:auto;
+            border-collapse:collapse;
+            background:white;
+            box-shadow:0 0 8px gray;
+        }
+
+        table,th,td{
+            border:1px solid black;
+        }
+
+        th{
+            background:#8B4513;
+            color:white;
+        }
+
+        th,td{
+            padding:10px;
+            text-align:center;
+        }
+
+        form{
+            width:60%;
+            margin:25px auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 8px gray;
+        }
+
+        input,textarea{
+            width:100%;
+            padding:10px;
+            margin:8px 0;
+            border:1px solid gray;
+            border-radius:5px;
+        }
+
+        button{
+            background:maroon;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:lightblue;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Medhavi Skills University</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">News</a>
+        <a href="#">Events</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<h2>Latest News</h2>
+
+<div class="news">
+
+<div class="card">
+    <h3>Sports Meet</h3>
+    <p><b>Date:</b> 17 July 2026</p>
+    <p>Annual sports meet will be held next week.</p>
+</div>
+
+<div class="card">
+    <h3>Workshop</h3>
+    <p><b>Date:</b> 20 July 2026</p>
+    <p>Web Development workshop for BCA students.</p>
+</div>
+
+<div class="card">
+    <h3>Placement Drive</h3>
+    <p><b>Date:</b> 25 July 2026</p>
+    <p>Campus placement drive for final year students.</p>
+</div>
+
+</div>
+
+<h2>Upcoming Events</h2>
+
+<table>
+
+<tr>
+    <th>Event Name</th>
+    <th>Date</th>
+    <th>Venue</th>
+    <th>Coordinator</th>
+</tr>
+
+<tr>
+    <td>Hackathon</td>
+    <td>22 July 2026</td>
+    <td>Seminar Hall</td>
+    <td>Mr. Raj</td>
+</tr>
+
+<tr>
+    <td>Cultural Fest</td>
+    <td>30 July 2026</td>
+    <td>Main Ground</td>
+    <td>Ms. Priya</td>
+</tr>
+
+</table>
+
+<h2>Contact Us</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter Name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter Email" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter Phone Number" required>
+
+<label>Message</label>
+<textarea rows="5" placeholder="Enter Message" required></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<footer>
+    © 2026 Medhavi Skills University
+</footer>
+
+</body>
+</html>
